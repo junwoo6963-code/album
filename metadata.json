@@ -1,0 +1,6 @@
+{
+  "name": "모노그래프 포토 앨범 (Monograph Photo Album)",
+  "description": "여러 장의 사진을 올려 한 페이지에 한 장씩 제목과 설명을 기록하고, 이전·다음 버튼으로 넘겨보며 고화질 PDF 앨범으로 저장하는 웹 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
